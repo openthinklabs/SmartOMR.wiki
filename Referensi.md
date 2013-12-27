@@ -1,3 +1,7 @@
-### Tautan Eksternal
+### Karya Tulis Ilmiah
 
 1. Rancangan Protokol Keamanan Data untuk Sistem Ujian Online, Wahyu Noviani P, FMIPA, Universitas Terbuka, Tangerang Selatan, http://www.pustaka.ut.ac.id/dev25/pdfprosiding2/fmipa2012016.pdf
+
+### Proyek Serupa
+
+1. Online Examination System(OES), http://oes.sourceforge.net/
