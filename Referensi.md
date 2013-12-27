@@ -18,3 +18,5 @@
 ### Kiosk
 
 1. New Ubuntu Kiosk image for 12.04, http://jacob.steelsmith.org/node/366
+2. Webconverger, http://webconverger.org/
+3. Fedora Kiosk Spin, http://spins.fedoraproject.org/kiosk/
