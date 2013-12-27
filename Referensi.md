@@ -14,3 +14,4 @@
 4. TAO is an Open Source e-Testing platform, http://www.taotesting.com/
 5. Online Examination System (MS-ACCESS database and .NET Framework 3.5), https://ooes.codeplex.com/
 6. TCExam, http://www.tcexam.org/
+7. Safe Exam Browser , http://www.safeexambrowser.org/
