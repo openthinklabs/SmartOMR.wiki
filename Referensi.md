@@ -1,10 +1,9 @@
 ### Karya Tulis
 
 1. Rancangan Protokol Keamanan Data untuk Sistem Ujian Online, Wahyu Noviani P, FMIPA, Universitas Terbuka, Tangerang Selatan, http://www.pustaka.ut.ac.id/dev25/pdfprosiding2/fmipa2012016.pdf
-
 2. Development of a Web-Based Online Examination System, http://thuir.thu.edu.tw/ir/retrieve/14659/V.7(109-120).pdf
-
 3. Report On Online Exam System, http://www.slideshare.net/dolly_g/report-on-online-exam-system-8917348
+4. An Architectural Insight into the National Online Examination System, http://www.ijeeee.org/Papers/094-Z00077E00158.pdf
 
 ### Proyek Serupa
 
