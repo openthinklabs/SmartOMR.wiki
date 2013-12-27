@@ -4,6 +4,8 @@
 2. Development of a Web-Based Online Examination System, http://thuir.thu.edu.tw/ir/retrieve/14659/V.7(109-120).pdf
 3. Report On Online Exam System, http://www.slideshare.net/dolly_g/report-on-online-exam-system-8917348
 4. An Architectural Insight into the National Online Examination System, http://www.ijeeee.org/Papers/094-Z00077E00158.pdf
+5. Intelligent Question Bank and Examination System, http://dspace.fsktm.um.edu.my/bitstream/1812/94/1/MSE_Dissertation_Report_Final.pdf
+6. Intelligent Examination System to Support Teacher’s Reflection  Measurement of Students’ Guided Feedback, http://conference.pixel-online.net/foe2013/common/download/Paper_pdf/542-ELE30-FP-Kosba-FOE2013.pdf
 
 ### Proyek Serupa
 
