@@ -1,1 +1,1 @@
-1. [Selection Key](Selection Key)
+1. [Selection Key](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/Selection-Key)
