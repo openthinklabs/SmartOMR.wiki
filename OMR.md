@@ -1,1 +1,2 @@
 1. [OMR, Builtin Default](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/OMR-Builtin-Default)
+1. [SDAPS, Scripts for data acquisition with paper-based surveys](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/SDAPS)
