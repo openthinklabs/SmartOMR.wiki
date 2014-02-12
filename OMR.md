@@ -1,3 +1,10 @@
+### Beberapa alternatif solusi yang "mungkin" bisa digunakan : 
+
 1. [OMR, Builtin Default](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/OMR-Builtin-Default)
 2. [SDAPS, Scripts for data acquisition with paper-based surveys](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/SDAPS)
 3. [ezOMR, An eazy to use OMR (Optical Mark Recognition) library](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/ezOMR)
+
+### Beberapa tulisan yang membahas OMR : 
+
+1. [COMPUTER VISION BASED OMR SHEET EVALUATION USING OPENCV](http://conference.aimt.edu.in/csit/cs_it%20paper/COMPUTER%20VISION%20BASED%20OMR%20SHEET%20EVALUATION.pdf)
+2. [Optical Mark Recognition with DotImage](http://www.codeproject.com/Articles/36378/Optical-Mark-Recognition-with-DotImage)
