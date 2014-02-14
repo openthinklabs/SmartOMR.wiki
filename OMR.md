@@ -9,3 +9,4 @@
 1. [COMPUTER VISION BASED OMR SHEET EVALUATION USING OPENCV](http://conference.aimt.edu.in/csit/cs_it%20paper/COMPUTER%20VISION%20BASED%20OMR%20SHEET%20EVALUATION.pdf)
 2. [Optical Mark Recognition with DotImage](http://www.codeproject.com/Articles/36378/Optical-Mark-Recognition-with-DotImage)
 3. [Mobile Based Auto Grading Of Answersheets ](https://stacks.stanford.edu/file/druid:yt916dh6570/Moon_Chidrewar_Yang_Mobile_OMR_System.pdf)
+4. [Image Alignment Algorithms](http://www.codeproject.com/Articles/24809/Image-Alignment-Algorithms)
