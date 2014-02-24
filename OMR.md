@@ -7,11 +7,11 @@
 
   4.a).  ScanWebApps, Set-up instructions for ODK Scan tools (TemplateMaker, etc.), [https://code.google.com/p/opendatakit/wiki/ScanWebApps](https://code.google.com/p/opendatakit/wiki/ScanWebApps)
 
-  4.b). mScan Template Maker, (https://github.com/UW-ICTD/TemplateMaker)[https://github.com/UW-ICTD/TemplateMaker]
+  4.b). mScan Template Maker, [https://github.com/UW-ICTD/TemplateMaker](https://github.com/UW-ICTD/TemplateMaker)
 
-  4.c). ODK Scan XLSX Form generator, (https://github.com/UW-ICTD/XLSXGenerator)[https://github.com/UW-ICTD/XLSXGenerator]
+  4.c). ODK Scan XLSX Form generator, [https://github.com/UW-ICTD/XLSXGenerator](https://github.com/UW-ICTD/XLSXGenerator)
 
-  4.d). XLSX Form Generator Documentation, (http://uw-ictd.github.io/XLSXGenerator/documentation.html)[http://uw-ictd.github.io/XLSXGenerator/documentation.html]
+  4.d). XLSX Form Generator Documentation, [http://uw-ictd.github.io/XLSXGenerator/documentation.html](http://uw-ictd.github.io/XLSXGenerator/documentation.html)
 
 ### Beberapa tulisan yang membahas OMR : 
 
