@@ -3,6 +3,7 @@
 1. [OMR, Builtin Default](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/OMR-Builtin-Default)
 2. [SDAPS, Scripts for data acquisition with paper-based surveys](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/SDAPS)
 3. [ezOMR, An eazy to use OMR (Optical Mark Recognition) library](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/ezOMR)
+4. OpenDataKit, Open Data Kit (ODK) is a free and open-source set of tools which help organizations author, field, and manage mobile data collection solutions, [http://opendatakit.org/](http://opendatakit.org/)
 
 ### Beberapa tulisan yang membahas OMR : 
 
