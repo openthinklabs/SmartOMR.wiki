@@ -4,6 +4,10 @@
 2. [SDAPS, Scripts for data acquisition with paper-based surveys](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/SDAPS)
 3. [ezOMR, An eazy to use OMR (Optical Mark Recognition) library](https://github.com/OpenThink-Labs/MultipleIntelligences/wiki/ezOMR)
 4. OpenDataKit, Open Data Kit (ODK) is a free and open-source set of tools which help organizations author, field, and manage mobile data collection solutions, [http://opendatakit.org/](http://opendatakit.org/)
+  4.a).  ScanWebApps, Set-up instructions for ODK Scan tools (TemplateMaker, etc.), [https://code.google.com/p/opendatakit/wiki/ScanWebApps](https://code.google.com/p/opendatakit/wiki/ScanWebApps)
+  4.b). mScan Template Maker, (https://github.com/UW-ICTD/TemplateMaker)[https://github.com/UW-ICTD/TemplateMaker]
+  4.c). ODK Scan XLSX Form generator, (https://github.com/UW-ICTD/XLSXGenerator)[https://github.com/UW-ICTD/XLSXGenerator]
+  4.d). XLSX Form Generator Documentation, (http://uw-ictd.github.io/XLSXGenerator/documentation.html)[http://uw-ictd.github.io/XLSXGenerator/documentation.html]
 
 ### Beberapa tulisan yang membahas OMR : 
 
