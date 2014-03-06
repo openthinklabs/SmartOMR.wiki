@@ -14,6 +14,7 @@
   4.d). XLSX Form Generator Documentation, [http://uw-ictd.github.io/XLSXGenerator/documentation.html](http://uw-ictd.github.io/XLSXGenerator/documentation.html)
 
   4.e). ODKScan_webapp, A Django app interface for ODK Scan, [https://github.com/nathanathan/ODKScan_webapp](https://github.com/nathanathan/ODKScan_webapp)
+     4.e.1). Django deployment: apache and mod_wsgi, http://jonblack.org/2012/07/07/django-deployment-apache-and-mod_wsgi/
 
 
 ### Beberapa tulisan yang membahas OMR : 
