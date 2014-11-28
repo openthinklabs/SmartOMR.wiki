@@ -6,6 +6,8 @@ sudo apt-get install python-xlrd
 
 sudo apt-get install python-xlwt
 
+sudo apt-get install python-textile
+
 /etc/supervisor/conf.d/celeryd.conf
 
 <pre>
