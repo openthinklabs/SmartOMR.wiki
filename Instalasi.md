@@ -4,6 +4,7 @@ sudo apt-get install php5-imagick
 
 /etc/supervisor/conf.d/celeryd.conf
 
+<pre>
 ; ==============================================
 ;  celery worker supervisor for Django
 ; ==============================================
@@ -26,4 +27,4 @@ stopwaitsecs = 600
 ; if rabbitmq is supervised, set its priority higher
 ; so it starts first
 priority=998
-
+</pre>
