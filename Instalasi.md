@@ -1,7 +1,9 @@
 ### Ubuntu
 
 sudo apt-get install php5-imagick
+
 sudo apt-get install python-xlrd
+
 sudo apt-get install python-xlwt
 
 /etc/supervisor/conf.d/celeryd.conf
