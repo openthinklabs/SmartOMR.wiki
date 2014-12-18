@@ -17,6 +17,8 @@
 
      4.e.1). Django deployment: apache and mod_wsgi, http://jonblack.org/2012/07/07/django-deployment-apache-and-mod_wsgi/
 
+5. Ruby Marks, https://github.com/andrerpbts/ruby_marks
+
 
 ### Beberapa tulisan yang membahas OMR : 
 
