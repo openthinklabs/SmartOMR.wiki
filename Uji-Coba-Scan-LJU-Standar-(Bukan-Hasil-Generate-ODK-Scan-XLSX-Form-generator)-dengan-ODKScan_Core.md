@@ -123,3 +123,31 @@ Coba kita debug, apakah proses alignment nya Ok ?
 Hasil pembacaannya sepertinya sama dengan Uji coba 2 ... 
 
 ![](https://scontent-a-sin.xx.fbcdn.net/hphotos-xfa1/v/t1.0-9/1924362_767640976606466_8037556774343557601_n.jpg?oh=68e4f9690830f545cac09ea45a867589&oe=5504C4E6)
+
+## Uji Coba 4
+
+Template
+
+Rotate 90 derajat.
+
+convert form_original.jpg -rotate -90 form_landscape.jpg
+
+Resize
+
+convert form_landscape.jpg -resize 1177x832 form_landscape_1177_832.jpg
+
+Buang warna yang mendekati #3fe3ff kecuali warna hitam 
+
+convert form_landscape_1177_832.jpg -fuzz 50% -fill white -opaque "#3fe3ff" form.jpg
+
+LJU
+
+convert lju_test.jpg -resize 1177x832 lju_test_1177_832.jpg
+
+Buang warna yang mendekati #3fe3ff kecuali warna hitam 
+
+convert lju_test_1177_832.jpg -fuzz 50% -fill white -opaque "#3fe3ff" lju_test_1177_832_cleansed.jpg
+
+Fiducial Kanan Bawah
+
+convert lju_test_1177_832_cleansed.jpg -page +980+700 fiducial_1.jpg -flatten lju_test_1.jpg
