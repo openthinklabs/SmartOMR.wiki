@@ -171,3 +171,11 @@ Fiducial Kanan Atas
 Fiducial Kiri Atas
 
 `convert lju_test_2.jpg -page +40+45 fiducial_3.jpg -flatten lju_final.jpg`
+
+Debug : 
+
+![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/s720x720/10846332_767791346591429_8817307337399070546_n.png?oh=c68a0b8f7d4caa7f6f9cf4e644b694e5&oe=5546B728&__gda__=1430145654_745b986eca0d8e473140aed51ef1b7e4)
+
+Uji coba ke 4, fiducial nya tidak terdeteksi oleh ODKScan_Core, sehingga proses alignment nya gagal...
+
+Kita coba Fiducial yang lain ... : 
