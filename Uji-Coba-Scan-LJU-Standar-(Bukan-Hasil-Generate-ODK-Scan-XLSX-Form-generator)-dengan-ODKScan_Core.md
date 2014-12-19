@@ -2,6 +2,9 @@
 
 Jika kita menggunakan ODKScan_Core, secara default kita harus membuat LJU dengan membawa software bawaan-nya, yaitu, XLSX Form generator, yang tampilanya seperti berikut :
 
+![](https://fbcdn-sphotos-g-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/10850284_767642433272987_6686369590194921957_n.jpg?oh=ab0315f183fde8c089d7f46ddff314d5&oe=55022269&__gda__=1425694133_cbf605533a5f1d79d55e939404a9e942)
+
+Perhatikan, bulatannya kosong,  berbeda dengan LJU yang ada pada umumnya, contohnya seperti berikut :
 
 
 
