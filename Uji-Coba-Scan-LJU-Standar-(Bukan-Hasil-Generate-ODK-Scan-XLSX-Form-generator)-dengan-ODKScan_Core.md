@@ -178,4 +178,12 @@ Debug :
 
 Uji coba ke 4, fiducial nya tidak terdeteksi oleh ODKScan_Core, sehingga proses alignment nya gagal...
 
-Kita coba Fiducial yang lain ... : 
+Kita coba Fiducial yang lain ... 
+
+Ternyata hasilnya sama saja ...
+
+Pada dokumentasi disebutkan kalau Template Maker nya belum mendukung mode landscape, mungkin ODKScan_Core juga tidak mendukung landscape ? 
+
+Coba, kita lakukan uji coba 5, sama dengan uji coba 4, hanya saja LJU dan template nya dibuat portrait.
+
+## Uji Coba 5 
