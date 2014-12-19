@@ -214,7 +214,11 @@ Sudut kanan bawah :
 
 ### LJU
 
-`convert lju_test.jpg -resize 832x1177 lju_test_832_1177.jpg`
+Rotate agar menjadi portrait : 
+
+`convert lju_test.jpg -rotate 90 lju_test_portrait.jpg`
+
+`convert lju_test_portrait.jpg -resize 832x1177 lju_test_832_1177.jpg`
 
 Buang warna yang mendekati #3fe3ff kecuali warna hitam 
 
@@ -235,4 +239,3 @@ Sudut kanan bawah :
 `convert lju_test_2.jpg -page +730+1000 fiducial_3.jpg -flatten lju_test_final.jpg`
 
 Debug : 
-
