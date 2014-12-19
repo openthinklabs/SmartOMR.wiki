@@ -126,21 +126,33 @@ Hasil pembacaannya sepertinya sama dengan Uji coba 2 ...
 
 ## Uji Coba 4
 
-Template
+### Template
 
 Rotate 90 derajat.
 
-convert form_original.jpg -rotate -90 form_landscape.jpg
+`convert form_original.jpg -rotate -90 form_landscape.jpg`
 
 Resize
 
-convert form_landscape.jpg -resize 1177x832 form_landscape_1177_832.jpg
+`convert form_landscape.jpg -resize 1177x832 form_landscape_1177_832.jpg`
 
 Buang warna yang mendekati #3fe3ff kecuali warna hitam 
 
-convert form_landscape_1177_832.jpg -fuzz 50% -fill white -opaque "#3fe3ff" form.jpg
+`convert form_landscape_1177_832.jpg -fuzz 50% -fill white -opaque "#3fe3ff" form_cleansed.jpg`
 
-LJU
+Fiducial Kanan Bawah
+
+`convert form_cleansed.jpg -page +970+700 fiducial_1.jpg -flatten form_cleansed_1.jpg`
+
+Fiducial Kanan Atas
+
+`convert form_cleansed_1.jpg -page +970+45 fiducial_2.png -flatten form_cleansed_2.jpg`
+
+Fiducial Kiri Atas
+
+`convert form_cleansed_2.jpg -page +40+45 fiducial_3.jpg -flatten form.jpg`
+
+### LJU
 
 convert lju_test.jpg -resize 1177x832 lju_test_1177_832.jpg
 
