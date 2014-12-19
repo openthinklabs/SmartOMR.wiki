@@ -12,6 +12,8 @@ Coba kita debug, apakah proses alignment nya Ok ?
 
 ![](https://scontent-a-sin.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/10846013_767590746611489_6440937763254212826_n.jpg?oh=50a8472f0d338a1971596d9046d3a86f&oe=54FE097F)
 
+Tapi sayang, meskipun hasil debug nya terlihat bagus, tapi hasil scan nya sepertinya masih jauh dari sempurna :
 
+![](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/p417x417/10520899_767595919944305_7388656578589017029_n.jpg?oh=c87296f10b4ca0c883b781fdbaba9342&oe=553FCD10&__gda__=1426036141_e862dd892c239c00e886e8d0353a7aa6)
 
 ## Uji Coba 2
