@@ -66,3 +66,5 @@ Sudut kanan bawah :
 `convert lju_test_2.jpg -page +730+1000 fiducial_3.jpg -flatten lju_test_final.jpg`
 
 Coba kita debug, apakah proses alignment nya Ok ?
+
+![](https://scontent-b-sin.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/10805537_767635946606969_8728962659858048065_n.jpg?oh=5fbae5c12a462483bb0fd229968653ef&oe=54F9D4EA)
