@@ -8,6 +8,18 @@ Perhatikan, bulatannya kosong,  berbeda dengan LJU yang ada pada umumnya, contoh
 
 ![](https://scontent-b-sin.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/10846408_767642886606275_5127321470252186404_n.jpg?oh=903e6465fc058a65ec4dfb93e9c1a220&oe=5545F7B7)
 
+Masalahnya adalah, ketika LJU (yang sudah diisi), kita scan dengan mode hitam-putih, kemudian langsung dibaca oleh ODKScan, maka setiap titik, pasti akan dibaca sebagai "dibulati", karena lingkaran didalamnya sudah berisi huruh atau angka, berikut contoh hasil pembacaannya : 
+
+![](https://scontent-b-sin.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/p417x417/10371954_767643423272888_2781891771671889806_n.jpg?oh=eaabe138f91081ff6fb34105ece40000&oe=550C72ED)
+
+Solusi yang terpikir saat ini adalah : 
+
+1. Scan LJU dengan mode berwarna 
+2. Hilangkan semua warna pada template dan LJU kecuali warna hitam
+3. Proses LJU
+
+Berikut beberapa percobaan yang sudah dilakukan :
+
 ## Uji Coba 1
 
 Langkah pertama, untuk template,  kita buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
