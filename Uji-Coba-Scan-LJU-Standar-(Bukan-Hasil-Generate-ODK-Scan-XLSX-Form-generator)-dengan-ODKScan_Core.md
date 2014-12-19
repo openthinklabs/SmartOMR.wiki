@@ -154,20 +154,20 @@ Fiducial Kiri Atas
 
 ### LJU
 
-convert lju_test.jpg -resize 1177x832 lju_test_1177_832.jpg
+`convert lju_test.jpg -resize 1177x832 lju_test_1177_832.jpg`
 
 Buang warna yang mendekati #3fe3ff kecuali warna hitam 
 
-convert lju_test_1177_832.jpg -fuzz 50% -fill white -opaque "#3fe3ff" lju_test_1177_832_cleansed.jpg
+`convert lju_test_1177_832.jpg -fuzz 50% -fill white -opaque "#3fe3ff" lju_test_1177_832_cleansed.jpg`
 
 Fiducial Kanan Bawah
 
-convert lju_test_1177_832_cleansed.jpg -page +970+700 fiducial_1.jpg -flatten lju_test_1.jpg
+`convert lju_test_1177_832_cleansed.jpg -page +970+700 fiducial_1.jpg -flatten lju_test_1.jpg`
 
 Fiducial Kanan Atas
 
-convert lju_test_1.jpg -page +970+45 fiducial_2.png -flatten lju_test_2.jpg
+`convert lju_test_1.jpg -page +970+45 fiducial_2.png -flatten lju_test_2.jpg`
 
 Fiducial Kiri Atas
 
-convert lju_test_2.jpg -page +40+45 fiducial_3.jpg -flatten lju_final.jpg
+`convert lju_test_2.jpg -page +40+45 fiducial_3.jpg -flatten lju_final.jpg`
