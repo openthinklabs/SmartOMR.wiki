@@ -187,3 +187,52 @@ Pada dokumentasi disebutkan kalau Template Maker nya belum mendukung mode landsc
 Coba, kita lakukan uji coba 5, sama dengan uji coba 4, hanya saja LJU dan template nya dibuat portrait.
 
 ## Uji Coba 5 
+
+### Template
+
+Resize
+
+`convert form_original.jpg -resize 832x1177 form_832_1177.jpg`
+
+Buang warna yang mendekati #3fe3ff kecuali warna hitam 
+
+`convert form_832_1177.jpg -fuzz 50% -fill white -opaque "#3fe3ff" form_cleansed.jpg`
+
+Kemudian kita tambah fiducial tiga sudutnya :
+
+Sudut kanan atas :
+
+`convert form_cleansed.jpg -page +723+42 fiducial_1.jpg -flatten form_1.jpg`
+
+Sudut kiri bawah :
+
+`convert form_1.jpg -page +50+1000 fiducial_2.png -flatten form_2.jpg`
+
+Sudut kanan bawah :
+
+`convert form_2.jpg -page +730+1000 fiducial_3.jpg -flatten form.jpg`
+
+### LJU
+
+`convert lju_test.jpg -resize 832x1177 lju_test_832_1177.jpg`
+
+Buang warna yang mendekati #3fe3ff kecuali warna hitam 
+
+`convert lju_test_832_1177.jpg -fuzz 50% -fill white -opaque "#3fe3ff" lju_test_832_1177_cleansed.jpg`
+
+Kemudian kita tambah fiducial tiga sudutnya :
+
+Sudut kanan atas :
+
+`convert lju_test_832_1177_cleansed.jpg -page +723+42 fiducial_1.jpg -flatten lju_test_1.jpg`
+
+Sudut kiri bawah :
+
+`convert lju_test_1.jpg -page +50+1000 fiducial_2.png -flatten lju_test_2.jpg`
+
+Sudut kanan bawah :
+
+`convert lju_test_2.jpg -page +730+1000 fiducial_3.jpg -flatten lju_test_final.jpg`
+
+Debug : 
+
