@@ -22,6 +22,10 @@ Kali ini kita coba dengan fiducial, langkah masih sama seperti langkah 1, hanya 
 
 Langkah pertama, untuk template,  kita buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
 
+Resize gambar menjadi lebar 832 dan tinggi 1177 : 
+
+`convert form_original.jpg  -resize 832x1177  form_original_832_1177.jpg`
+
 `convert form_original_832_1177.jpg -fuzz 50% -fill white -opaque "#3fe3ff" form_original_832_1177_cleansed.jpg`
 
 Kemudian kita tambah fiducial tiga sudutnya : 
@@ -36,12 +40,16 @@ Sudut kiri bawah :
 
 Sudut kanan bawah :
 
-`convert form_2.jpg -page +730+1000 fiducial_3.jpg -flatten form_3.jpg`
-
+`convert form_2.jpg -page +730+1000 fiducial_3.jpg -flatten form.jpg`
 
 Kemudian LJU yang sudah dibulati, discan dengan mode full color, kemudian lakukan langkah yang sama,  buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
 
-`convert lju_test.jpg -fuzz 50% -fill white -opaque "#3fe3ff" lju_test_cleansed.jpg`
+Sebelumnya resize gambar menjadi lebar 832 dan tinggi 1177 : 
+
+`convert lju_test.jpg  -resize 832x1177  lju_test_832_1177.jpg`
+
+
+`convert lju_test_832_1177.jpg -fuzz 50% -fill white -opaque "#3fe3ff" lju_test_cleansed.jpg`
 
 Kemudian kita tambah fiducial tiga sudutnya : 
 
@@ -55,7 +63,6 @@ Sudut kiri bawah :
 
 Sudut kanan bawah :
 
-`convert lju_test_2.jpg -page +730+1000 fiducial_3.jpg -flatten lju_test_3.jpg`
+`convert lju_test_2.jpg -page +730+1000 fiducial_3.jpg -flatten lju_test_final.jpg`
 
 Coba kita debug, apakah proses alignment nya Ok ?
-
