@@ -8,4 +8,4 @@ Kemudian LJU yang sudah dibulati, discan dengan mode full color, kemudian lakuka
 
 Coba kita debug, apakah proses alignment nya Ok ?
 
-...
+![](https://scontent-a-sin.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/10846013_767590746611489_6440937763254212826_n.jpg?oh=50a8472f0d338a1971596d9046d3a86f&oe=54FE097F)
