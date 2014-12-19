@@ -6,7 +6,7 @@ Jika kita menggunakan ODKScan_Core, secara default kita harus membuat LJU dengan
 
 Perhatikan, bulatannya kosong,  berbeda dengan LJU yang ada pada umumnya, contohnya seperti berikut :
 
-
+![](https://scontent-b-sin.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/10846408_767642886606275_5127321470252186404_n.jpg?oh=903e6465fc058a65ec4dfb93e9c1a220&oe=5545F7B7)
 
 ## Uji Coba 1
 
