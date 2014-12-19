@@ -1,6 +1,6 @@
 ## Uji Coba 1
 
-Langkah pertama kita buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
+Langkah pertama, untuk template,  kita buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
 
 `convert form_original.jpg -fuzz 50% -fill white -opaque "#3fe3ff" form.jpg`
 
@@ -19,3 +19,30 @@ Tapi sayang, meskipun hasil debug nya terlihat bagus, tapi hasil scan nya sepert
 ## Uji Coba 2
 
 Kali ini kita coba dengan fiducial, langkah masih sama seperti langkah 1, hanya kali kita coba menambahkan 4 buah fiducial di lembar template dan lju yang ingin kita scan, masing-masing diujung dokumen.
+
+Langkah pertama, untuk template,  kita buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
+
+convert form_original_832_1177.jpg -fuzz 50% -fill white -opaque "#3fe3ff" form_original_832_1177_cleansed.jpg
+
+Kemudian kita tambah fiducial tiga sudutnya : 
+
+Sudut kanan atas : 
+
+`convert form_original_832_1177_cleansed.jpg -page +723+42 fiducial_1.jpg -flatten form_1.jpg`
+
+Sudut kiri bawah :
+
+`convert form_1.jpg -page +50+1000 fiducial_2.png -flatten form_2.jpg`
+
+Sudut kanan bawah :
+
+`convert form_2.jpg -page +730+1000 fiducial_3.jpg -flatten form_3.jpg`
+
+
+Kemudian LJU yang sudah dibulati, discan dengan mode full color, kemudian lakukan langkah yang sama,  buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
+
+`convert lju_test.jpg -fuzz 50% -fill white -opaque "#3fe3ff" lju_cleansed.jpg `
+
+Coba kita debug, apakah proses alignment nya Ok ?
+
+![](https://scontent-a-sin.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/10846013_767590746611489_6440937763254212826_n.jpg?oh=50a8472f0d338a1971596d9046d3a86f&oe=54FE097F)
