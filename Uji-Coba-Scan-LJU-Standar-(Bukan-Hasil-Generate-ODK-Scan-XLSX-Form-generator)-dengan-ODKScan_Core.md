@@ -68,3 +68,7 @@ Sudut kanan bawah :
 Coba kita debug, apakah proses alignment nya Ok ?
 
 ![](https://scontent-b-sin.xx.fbcdn.net/hphotos-xpa1/v/t1.0-9/10805537_767635946606969_8728962659858048065_n.jpg?oh=5fbae5c12a462483bb0fd229968653ef&oe=54F9D4EA)
+
+Sepertinya fiducial tambahan berupa gambar tidak terpakai ..., tapi karena sebelumnya gambar template dan lju yang ingin dibaca sudah diresize agar memiliki ukuran yang sama, hasil pembacaannya sepertinya sudah jauh lebih baik : 
+
+![](https://scontent-b-sin.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/10404866_767637813273449_806808428643183906_n.jpg?oh=b859904b3f8ba78ab7f48e5ae297703d&oe=55042AC6)
