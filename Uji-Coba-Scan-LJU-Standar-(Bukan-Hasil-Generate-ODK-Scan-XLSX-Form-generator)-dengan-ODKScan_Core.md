@@ -97,3 +97,7 @@ Sebelumnya resize gambar menjadi lebar 832 dan tinggi 1177 :
 Coba kita debug, apakah proses alignment nya Ok ?
 
 ![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xap1/v/t1.0-9/10458325_767640273273203_2602123370506558074_n.jpg?oh=a14c1f96568cb56147d484bb9defeb41&oe=550148AE&__gda__=1426795634_bda1e544eebfac1ab1505c108c3c737c)
+
+Hasil pembacaannya sepertinya sama dengan Uji coba 2 ... 
+
+![](https://scontent-a-sin.xx.fbcdn.net/hphotos-xfa1/v/t1.0-9/1924362_767640976606466_8037556774343557601_n.jpg?oh=68e4f9690830f545cac09ea45a867589&oe=5504C4E6)
