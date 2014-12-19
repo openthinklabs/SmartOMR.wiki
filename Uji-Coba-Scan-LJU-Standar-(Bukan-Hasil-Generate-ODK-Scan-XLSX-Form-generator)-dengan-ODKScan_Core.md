@@ -239,3 +239,5 @@ Sudut kanan bawah :
 `convert lju_test_2.jpg -page +730+1000 fiducial_3.jpg -flatten lju_test_final.jpg`
 
 Debug : 
+
+https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/p417x417/10390477_767804636590100_4582726990149779486_n.png?oh=2eeb41df659adde8c048a8b52d3e7beb&oe=54FE27FA&__gda__=1430313287_478f93e6392058ddb65b8e5f607cf176
