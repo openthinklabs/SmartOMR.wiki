@@ -1,3 +1,10 @@
+## Masalah yang Dihadapi 
+
+Jika kita menggunakan ODKScan_Core, secara default kita harus membuat LJU dengan membawa software bawaan-nya, yaitu, XLSX Form generator, yang tampilanya seperti berikut :
+
+
+
+
 ## Uji Coba 1
 
 Langkah pertama, untuk template,  kita buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
