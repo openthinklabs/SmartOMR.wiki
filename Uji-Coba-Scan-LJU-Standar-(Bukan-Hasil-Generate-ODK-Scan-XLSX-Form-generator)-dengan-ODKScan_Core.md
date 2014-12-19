@@ -17,3 +17,5 @@ Tapi sayang, meskipun hasil debug nya terlihat bagus, tapi hasil scan nya sepert
 ![](https://fbcdn-sphotos-d-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/p417x417/10520899_767595919944305_7388656578589017029_n.jpg?oh=c87296f10b4ca0c883b781fdbaba9342&oe=553FCD10&__gda__=1426036141_e862dd892c239c00e886e8d0353a7aa6)
 
 ## Uji Coba 2
+
+Kali ini kita coba dengan fiducial, langkah masih sama seperti langkah 1, hanya kali kita coba menambahkan 4 buah fiducial di lembar template dan lju yang ingin kita scan, masing-masing diujung dokumen.
