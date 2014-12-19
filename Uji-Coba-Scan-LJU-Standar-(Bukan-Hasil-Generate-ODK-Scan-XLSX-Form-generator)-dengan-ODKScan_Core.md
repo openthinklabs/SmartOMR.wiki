@@ -72,3 +72,28 @@ Coba kita debug, apakah proses alignment nya Ok ?
 Sepertinya fiducial tambahan berupa gambar tidak terpakai ..., tapi karena sebelumnya gambar template dan lju yang ingin dibaca sudah diresize agar memiliki ukuran yang sama, hasil pembacaannya sepertinya sudah jauh lebih baik : 
 
 ![](https://scontent-b-sin.xx.fbcdn.net/hphotos-xpf1/v/t1.0-9/10404866_767637813273449_806808428643183906_n.jpg?oh=b859904b3f8ba78ab7f48e5ae297703d&oe=55042AC6)
+
+## Uji Coba 3
+
+Kali ini kita coba sama persis dengan Uji Coba 1, tapi sebelumnya, gambar template dan gambar LJU diresize agar memiliki ukuran yang sama.
+
+Langkah pertama, untuk template,  kita buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
+
+Jangan lupa, Resize gambar menjadi lebar 832 dan tinggi 1177 : 
+
+`convert form_original.jpg  -resize 832x1177  form_original_832_1177.jpg`
+
+`convert form_original_832_1177.jpg -fuzz 50% -fill white -opaque "#3fe3ff" form.jpg`
+
+Kemudian LJU yang sudah dibulati, discan dengan mode full color, kemudian lakukan langkah yang sama,  buang semua warna yang mendekati biru (warna LJU), kecuali warna hitam : 
+
+Sebelumnya resize gambar menjadi lebar 832 dan tinggi 1177 : 
+
+`convert lju_test.jpg  -resize 832x1177  lju_test_832_1177.jpg`
+
+
+`convert lju_test_832_1177.jpg -fuzz 50% -fill white -opaque "#3fe3ff" lju_test_final.jpg`
+
+Coba kita debug, apakah proses alignment nya Ok ?
+
+
