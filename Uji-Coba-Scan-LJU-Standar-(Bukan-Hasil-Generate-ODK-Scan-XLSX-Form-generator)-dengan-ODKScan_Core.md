@@ -260,4 +260,26 @@ Untuk percobaan ke 6 ini, kita ingin coba membaca LJU apa adanya, tanpa ada pemb
 
 ### Template
 
+Template discan berwarna, kemudian dirotate agar layoutnya menjadi portrait (jika belum). 
+
+`convert form_original.jpg -rotate 90 form_landscape.jpg`
+
 ### LJU
+
+LJU juga demikian, discan berwarna, kemudian dirotate agar layoutnya menjadi portrai (jika belum).
+
+`convert -rotate 90 plustek2.jpg lju_test_portrait.jpg`
+
+Buat template.json, yang dilakukan hanya mengubah clasifier_height dan weight, agar hasilnya maksimal, kemudian lakukan scan. 
+
+`./ODKScan.run /path/to/template  /path/to/scanned/form/lju_test_final.jpg /output/path`
+
+Sebagian hasil output :
+
+Scanner Fujitsu :
+
+![](https://fbcdn-sphotos-c-a.akamaihd.net/hphotos-ak-xfa1/v/t1.0-9/10408005_768198183217412_8359271674536919282_n.png?oh=6d682c902079c7920de7959d44061292&oe=55362F18&__gda__=1426817838_264c4460e511dbe07501f290dce90345) 
+
+Scanner Plustek :
+
+![](https://scontent-a-sin.xx.fbcdn.net/hphotos-xaf1/v/t1.0-9/p280x280/10393755_768195486551015_5366785423071154394_n.png?oh=ea80c72075defc336f3eadc0b40ce664&oe=5536770E)
