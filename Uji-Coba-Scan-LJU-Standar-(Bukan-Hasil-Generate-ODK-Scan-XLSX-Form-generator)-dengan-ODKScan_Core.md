@@ -254,10 +254,10 @@ Debug :
 
 Dari percobaan yang menggunakan fiducial, ada yang tidak logis, hal sederhana ini tidak terpikir oleh saya sebelumnya. Penambahan fiducial setelah template & LJU di scan, tentu tidak bermanfaat, dan bahkan membuat proses alignment makin tidak benar. 
 
-Pada prakteknya fiducal sudah ada pada fisik template & LJU. 
+Pada prakteknya, seharusnya fiducal sudah ada pada fisik template & LJU, bukan ditambahkan pada hasil scan seperti pada percobaan-percobaan sebelumnya.
 
 Untuk percobaan ke 6 ini, kita ingin coba membaca LJU apa adanya, tanpa ada pembuangan warna dari template dan LJU, kemudian, kalau OK, kita akan coba membuat warna pada area tertentu saja pada template dan LJU, yaitu area yang dibulati oleh peserta ujian. 
 
 ### Template
 
-### Template 7
+### LJU
