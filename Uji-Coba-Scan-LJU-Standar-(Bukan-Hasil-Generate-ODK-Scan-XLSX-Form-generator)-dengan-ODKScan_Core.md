@@ -249,3 +249,15 @@ Sudut kiri atas :
 Debug : 
 
 ![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t1.0-9/p417x417/10390477_767804636590100_4582726990149779486_n.png?oh=2eeb41df659adde8c048a8b52d3e7beb&oe=54FE27FA&__gda__=1430313287_478f93e6392058ddb65b8e5f607cf176)
+
+## Uji Coba 6 
+
+Dari percobaan yang menggunakan fiducial, ada yang tidak logis, hal sederhana ini tidak terpikir oleh saya sebelumnya. Penambahan fiducial setelah template & LJU di scan, tentu tidak bermanfaat, dan bahkan membuat proses alignment makin tidak benar. 
+
+Pada prakteknya fiducal sudah ada pada fisik template & LJU. 
+
+Untuk percobaan ke 6 ini, kita ingin coba membaca LJU apa adanya, tanpa ada pembuangan warna dari template dan LJU, kemudian, kalau OK, kita akan coba membuat warna pada area tertentu saja pada template dan LJU, yaitu area yang dibulati oleh peserta ujian. 
+
+### Template
+
+### Template 7
