@@ -210,7 +210,11 @@ Sudut kiri bawah :
 
 Sudut kanan bawah :
 
-`convert form_2.jpg -page +730+1000 fiducial_3.jpg -flatten form.jpg`
+`convert form_2.jpg -page +730+1000 fiducial_3.jpg -flatten form_3.jpg`
+
+Sudut kiri atas : 
+
+`convert form_3.jpg -page -42+42 fiducial_4.jpg -flatten form.jpg `
 
 ### LJU
 
@@ -236,7 +240,11 @@ Sudut kiri bawah :
 
 Sudut kanan bawah :
 
-`convert lju_test_2.jpg -page +730+1000 fiducial_3.jpg -flatten lju_test_final.jpg`
+`convert lju_test_2.jpg -page +730+1000 fiducial_3.jpg -flatten lju_test_3.jpg`
+
+Sudut kiri atas : 
+
+`convert lju_test_3.jpg -page -42+42 fiducial_4.jpg -flatten lju_test_final.jpg `
 
 Debug : 
 
