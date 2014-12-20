@@ -283,3 +283,5 @@ Scanner Fujitsu :
 Scanner Plustek :
 
 ![](https://scontent-a-sin.xx.fbcdn.net/hphotos-xaf1/v/t1.0-9/p280x280/10393755_768195486551015_5366785423071154394_n.png?oh=ea80c72075defc336f3eadc0b40ce664&oe=5536770E)
+
+Cara menghitung item_x dan item_y segmen, dapat diunduh disini, [https://github.com/OpenThink-Labs/SmartOMR/blob/master/hitung_item_xy_segmen.ods](https://github.com/OpenThink-Labs/SmartOMR/blob/master/hitung_item_xy_segmen.ods)
